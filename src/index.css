@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'founders';
+    src: url('./fonts/FoundersGrotesk-Semibold.woff2') format('woff2');
+}
+@font-face {
+    font-family: 'neue';
+    src: url('./fonts/NeueMontreal-Regular.woff2') format('woff2' );
+}
+@font-face {
+    font-family: 'fgt';
+    src: url('./fonts/FoundersGrotesk-Semibold1.ttf') ;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
