@@ -1,8 +1,10 @@
-# deepxochi (Ochi Design Clone)
+# Ochi Design Clone
 
 Hey there! This is a basic clone of the [Ochi Design](https://ochi.design/) website that I built back in my early learning days to get comfortable with React, Tailwind CSS, and front-end animations.
 
 > **Historical note:** Built in the **pre-AI era** — hand-typed with docs, Stack Overflow, and trial and error. Among the rare samples of human written code.🦖
+
+![deepxochi screenshot](./screenshot.png)
 
 ## Tech Stack
 
